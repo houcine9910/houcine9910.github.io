@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.houcine9910.twa",
+    "sha256_cert_fingerprints": ["26:98:9F:74:08:15:99:B3:B9:92:5E:AB:96:97:2A:EF:12:7A:2E:7A:1A:59:5C:98:66:ED:2F:A8:39:35:23:9A"]
+  }
+}]
